@@ -1,5 +1,5 @@
 import { createBrowserRouter, Navigate } from "react-router-dom";
-import All from "../modules/pages/All";
+import AllTasksPage from "../Taskmanage/page/all";
 
 export const router = createBrowserRouter([
     {
@@ -8,7 +8,7 @@ export const router = createBrowserRouter([
   },
   {
     path: "/welcome",
-    element: <All />,
+    element: <AllTasksPage />,
   },
     // {
     //   path: "/",
