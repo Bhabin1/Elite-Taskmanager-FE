@@ -187,7 +187,6 @@ const TaskManager: React.FC = () => {
         </div>
       </div>
 
-      {/* Add Task Modal */}
       <AddTask
         isOpen={isAddOpen}
         onClose={() => setIsAddOpen(false)}

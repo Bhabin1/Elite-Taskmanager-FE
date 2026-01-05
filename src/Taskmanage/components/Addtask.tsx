@@ -63,10 +63,10 @@ const AddTask: React.FC<AddTaskProps> = ({
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm">
       <div className="w-full max-w-5xl rounded-xl bg-white shadow-2xl">
-        {/* Header */}
+   
         <div className="flex items-center justify-between rounded-t-xl bg-gradient-to-r from-indigo-600 to-indigo-500 px-6 py-4 text-white">
           <h2 className="text-lg font-semibold">Add New Task</h2>
-          <button onClick={onClose} className="text-2xl">
+          <button onClick={onClose} className="text-2xl text-red-600">
             ×
           </button>
         </div>
